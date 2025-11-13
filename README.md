@@ -104,10 +104,7 @@ Let’s connect and collaborate!
 
 ---
 
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HtooAungKha&show_icons=true&theme=radical" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HtooAungKha&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
