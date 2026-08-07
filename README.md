@@ -1,82 +1,82 @@
 <!-- Profile Header -->
-<h1 align="center">Hi, I'm Htoo Aung Kha</h1>
-<h3 align="center">Data Science Student | Aspiring Data Engineer | Cloud & Analytics Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:htootristan1006@gmail.com"><img src="https://img.shields.io/badge/Email-htootristan1006%40gmail.com-red?style=flat-square&logo=gmail"></a>
-  <a href="https://htooaungkha.dev"><img src="https://img.shields.io/badge/Website-htooaungkha.dev-blue?style=flat-square&logo=google-chrome"></a>
-  <a href="https://github.com/HtooAungKha"><img src="https://img.shields.io/badge/GitHub-HtooAungKha-black?style=flat-square&logo=github"></a>
-  <a href="https://www.linkedin.com/in/htooaungkha"><img src="https://img.shields.io/badge/LinkedIn-HtooAungKha-blue?style=flat-square&logo=linkedin"></a>
-</p>
+# Htoo Aung Kha
+
+**Data Science · Data Engineering · Cloud & Analytics**
+
+Working with Apache Spark · Airflow · Delta Lake · Docker · AWS
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://htooaungkha.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/htooaungkha)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:htootristan1006@gmail.com)
+
+</div>
 
 ---
 
-### 🧠 About Me
+### About Me
 
-I’m a **data-driven problem solver** passionate about building scalable **data pipelines**, automating **ETL workflows**, and uncovering insights through **data analytics** and **machine learning**.
+I’m a **data-driven problem solver** passionate about building scalable **data pipelines**, automating **ETL workflows**, and uncovering insights through **Snowflakes** and **Databricks**.
 Currently pursuing a **B.S. in Data Science** at *San Jose State University (2025–2027)*.
 
 ---
 
-### 💼 Experience
+###  Experience
 
-**💻 Data Analyst Intern — UL Solutions** *(Apr 2025 – Aug 2025)*
-- Automated RF test data pipelines (Wi-Fi, Bluetooth, LTE, 5G, 6G) for performance analytics.
-- Built SQL and Python scripts for anomaly detection and data extraction.
-- Collaborated with engineers to optimize data flows and improve test throughput.
-
-**🥗 Server — Hungry Cow** *(Jan 2023 – Present, Part-time)*
-- Delivered high-quality customer service while coordinating team workflows and transactions.
+**RF Technician — UL Solutions** *(Apr 2025 – Present)*
+- Conduct RF testing for Wi-Fi, Bluetooth, LTE, 5G, and 6G technologies.
+- Use Python and YAML to support test data processing, extraction, and analysis.
+- Work with engineers to troubleshoot test issues and improve testing workflows.
+- Analyze RF test results and maintain accurate technical data and documentation.
 
 ---
 
-### 🚀 Projects
 
-**📊 Sales Dashboard & Insights (Capstone Project — SJCC)**
-- Built an end-to-end ETL pipeline using SQL & Python for sales data aggregation.
-- Created Tableau dashboards to visualize profitability and shipping metrics.
+### Tech Stack
 
-**🛍 Product Sales Analysis (Capstone Project — SJCC)**
-- Automated workflows to categorize products and compute revenue by category.
-- Combined Excel + Tableau for streamlined business reporting.
-
-**🧾 Retail Sales ETL Pipeline (Personal Project)**
-- Designed a Python-based ETL pipeline (pandas + SQLite).
-- Modularized scripts (extract, transform, load) with configuration-based setups and `pytest` testing.
-
----
-
-### ⚙️ Tech Stack
-
-#### 💻 Languages & Tools
+#### Languages & Databases
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
+#### Data Engineering
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD8?style=for-the-badge&logo=databricks&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL%20%2F%20ELT-0096D6?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-#### ☁️ Data Engineering & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL%2FELT-0096D6?style=for-the-badge)
-![Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+#### Cloud & Data Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 
-#### 📊 Data Visualization
+#### Machine Learning & Data Science
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+#### Analytics & Visualization
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-#### 🤖 Machine Learning (Familiar)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 ---
 
-### 🏅 Certifications
+### Certifications
 
 🎓 **AWS Certified:**
 - Cloud Practitioner
@@ -86,17 +86,10 @@ Currently pursuing a **B.S. in Data Science** at *San Jose State University (202
 
 ---
 
-### 🎯 Currently Learning
-
-🌱 Deepening my knowledge in:  
-- Advanced **Data Engineering** (Airflow, Spark, CloudFormation)
-- **Swift** & **Go** for backend and systems programming
-- **Machine Learning** fundamentals and model deployment
-
----
 
 
-### 📬 Get in Touch
+
+### Get in Touch
 
 Let’s connect and collaborate!
 📧 **Email:** [htootristan1006@gmail.com](mailto:htootristan1006@gmail.com)
@@ -104,11 +97,3 @@ Let’s connect and collaborate!
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HtooAungKha&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
-### ✨ Quote
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
