@@ -99,8 +99,8 @@ Currently pursuing a **B.S. in Data Science** at *San Jose State University (202
 ### Get in Touch
 
 Let’s connect and collaborate!
-📧 **Email:** [htootristan1006@gmail.com](mailto:htootristan1006@gmail.com)
-🌐 **Website:** [htooaungkha.dev](https://htooaungkha.dev)
+**Email:** [htootristan1006@gmail.com](mailto:htootristan1006@gmail.com)
+**Website:** [htooaungkha.dev](https://htooaungkha.dev)
 
 ---
 
